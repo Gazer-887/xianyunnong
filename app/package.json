@@ -1,0 +1,49 @@
+{
+  "name": "xianyunnong",
+  "productName": "纤云弄",
+  "version": "0.1.0",
+  "description": "纤云弄 —— 本地优先的 AI 小说写作工作台（自定义模型接入）",
+  "private": true,
+  "license": "MIT",
+  "author": {
+    "name": "Gazer-887"
+  },
+  "main": "./out/main/index.js",
+  "scripts": {
+    "dev": "electron-vite dev -- --remote-debugging-port=9223",
+    "build": "electron-vite build",
+    "typecheck:node": "tsc --noEmit -p tsconfig.node.json --composite false",
+    "typecheck:web": "tsc --noEmit -p tsconfig.web.json --composite false",
+    "typecheck": "npm run typecheck:node && npm run typecheck:web",
+    "dist": "electron-vite build && electron-builder --win nsis --config electron-builder.yml"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.3.0",
+    "@mdxeditor/editor": "^4.3.4",
+    "@mdxeditor/gurx": "^1.2.4",
+    "diff": "^9.0.0",
+    "docx": "^9.15.0",
+    "isomorphic-git": "^1.38.4",
+    "openai": "^7.45.1",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1"
+  },
+  "devDependencies": {
+    "@ant-design/icons": "^5.6.1",
+    "@electron-toolkit/preload": "^3.0.0",
+    "@electron-toolkit/utils": "^4.0.0",
+    "@types/diff": "^7.0.2",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.0",
+    "antd": "^6.4.5",
+    "electron": "^35.0.0",
+    "electron-builder": "^26.0.0",
+    "electron-vite": "^3.0.0",
+    "png-to-ico": "^2.1.8",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "typescript": "^5.7.0",
+    "vite": "^6.0.0"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "chapters": [],
+  "records": [
+    {
+      "relativePath": "records/Smart Context-Umfassende Romaninformationsextraktion.md",
+      "isSmartContext": true,
+      "smartContextPrompt": "Fasse das Langzeitgedächtnis dieses Werks zu einem Kontext zusammen, der beim Weiterschreiben als Referenz dient. Er sollte vier Bereiche abdecken:\n\n1. Stil und Ton: Erzählperspektive, Sprachgewohnheiten, Tempo und emotionale Stimmung.\n2. Figurenprofile: Persönlichkeit, Ziele, Sprechweise, Vorgeschichte und Beziehungen der Hauptfiguren; auch darauf achten, wie sie sich im Laufe der Handlung verändern.\n3. Welt: Genre, Epoche und Schauplatz sowie die zentralen Regeln, die durchgehend gelten müssen.\n4. Handlungsstand: Was auf Haupt- und Nebenhandlungssträngen geschehen ist, wichtige Ereignisse und noch offene Fährten, Kapitel für Kapitel zusammengefasst.\n\nHinweise: Die Informationen möglichst vollständig erfassen, aber knapp und verständlich formulieren, sodass sie beim Schreiben direkt verwendbar sind."
+    }
+  ],
+  "roles": []
+}

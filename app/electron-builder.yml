@@ -1,0 +1,24 @@
+appId: local.xianyunnong.app
+productName: 纤云弄
+directories:
+  buildResources: ../assets/brand
+  output: ../release
+files:
+  - out/**
+  - package.json
+extraResources:
+  - from: ../assets/brand/icon.png
+    to: icon.png
+  - from: resources/templates
+    to: templates
+  - from: resources/skills
+    to: skills
+win:
+  target:
+    - nsis
+  icon: ../assets/brand/icon.ico
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  artifactName: 纤云弄-Setup-${version}.${ext}
+  shortcutName: 纤云弄

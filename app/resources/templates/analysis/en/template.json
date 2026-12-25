@@ -1,0 +1,13 @@
+{
+  "chapters": [
+  ],
+  "records": [
+    {
+      "relativePath": "records/Smart Context-Comprehensive Novel Information Extraction.md",
+      "isSmartContext": true,
+      "smartContextPrompt": "Please condense this work's long-term memory into a reference context for future writing sessions, covering four areas:\n\n1. Voice and tone: narrative perspective, language habits, pacing, and emotional atmosphere.\n2. Character profiles: each main character's personality, goals, speech habits, background, and relationships, noting how they grow or change as the story unfolds.\n3. Worldbuilding: genre, era and setting, and the core rules that must stay consistent.\n4. Plot progress: what has happened on the main and side storylines, key events, and unresolved foreshadowing, summarized chapter by chapter.\n\nKeep it thorough but concise and plain, so it can be reused directly while drafting."
+    }
+  ],
+  "roles": [
+  ]
+}

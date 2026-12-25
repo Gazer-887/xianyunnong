@@ -1,0 +1,18 @@
+# 台账（不入 git）
+NOTEBOOK/
+PLAN/
+
+# 本地工作目录（不纳入版本库）
+_research/
+_unpacked/
+
+# Node / 构建产物
+node_modules/
+dist/
+out/
+release/
+app/out/
+
+# 系统杂项
+*.log
+Thumbs.db

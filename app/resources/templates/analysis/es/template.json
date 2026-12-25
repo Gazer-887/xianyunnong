@@ -1,0 +1,11 @@
+{
+  "chapters": [],
+  "records": [
+    {
+      "relativePath": "records/Smart Context-Comprehensive Novel Information Extraction.md",
+      "isSmartContext": true,
+      "smartContextPrompt": "Resume la memoria a largo plazo de esta obra en un contexto de referencia para seguir escribiendo, cubriendo cuatro bloques:\n\n1. Voz y tono: perspectiva narrativa, hábitos de lenguaje, ritmo y atmósfera emocional.\n2. Perfiles de personajes: personalidad, metas, forma de hablar, antecedentes y relaciones de los personajes principales, señalando cómo cambian a lo largo de la historia.\n3. Mundo: género, época y lugar, y las reglas esenciales que deben mantenerse coherentes.\n4. Avance de la trama: lo ocurrido en la trama principal y las secundarias, los hechos clave y los hilos aún sin resolver, resumidos capítulo a capítulo.\n\nIndicaciones: recoge la información con la mayor exhaustividad posible, con un lenguaje claro y breve, listo para consultar durante la escritura."
+    }
+  ],
+  "roles": []
+}
