@@ -16,3 +16,9 @@ app/out/
 # 系统杂项
 *.log
 Thumbs.db
+
+# 密钥与本地配置（不入 git）
+.env*
+settings.json
+.xianyunnong/
+*.local
